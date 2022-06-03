@@ -93,15 +93,15 @@ Ejemplo:
 ![image](https://user-images.githubusercontent.com/103690658/171771994-58d570c4-a9a2-47a6-989c-119fbbcfbc45.png)
 
 Referencias
-Ali, A.-R. (25 de 02 de 2016). Una actualización suave sobre las clases y los objetos de Python. Obtenido de https://code.tutsplus.com/tutorials/a-smooth-refresher-on-pythons-classes-and-objects--cms-25598
-aprendeconalf. (08 de 03 de 2021). Programación Orientada a Objetos. Obtenido de https://aprendeconalf.es/docencia/python/manual/objetos/
-Foundation., P. S. (2022). Clases. Obtenido de https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo
-Gómez, J. J. (2022). Programación orientada a objetos (POO) en Python. Obtenido de https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/
-Hector Docs. (27 de 09 de 2018). Atributos y métodos. Obtenido de https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
-LIMA, A. (2022). CONSTRUCTORES EN PYTHON. Obtenido de https://es.acervolima.com/constructores-en-python/
-R.L., C. (2019). Programación orientada a objetos¶. Obtenido de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion9/poo.html
-Regularovich, V. (2022). constructor de clases de python. Obtenido de https://www.linuxteaching.com/article/python_class_constructor
-Tutorial de Python. (2022). Clases. Obtenido de https://tutorial.recursospython.com/clases/
-uniwebsidad. (2013). 5.2. Programación Orientada a Objetos. Obtenido de https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
-yacklyon. (07 de 10 de 2019). CURSO de PYTHON 2020 CONSTRUCTORES. Obtenido de https://www.youtube.com/watch?v=ElObT5rOx2M
+* Ali, A.-R. (25 de 02 de 2016). Una actualización suave sobre las clases y los objetos de Python. Obtenido de https://code.tutsplus.com/tutorials/a-smooth-refresher-on-pythons-classes-and-objects--cms-25598
+ aprendeconalf. (08 de 03 de 2021). Programación Orientada a Objetos. Obtenido de https://aprendeconalf.es/docencia/python/manual/objetos/
+* Foundation., P. S. (2022). Clases. Obtenido de https://docs.python.org/es/3/tutorial/classes.html#:~:text=Las%20clases%20de%20Python%20proveen,clase%20base%20con%20el%20mismo
+* Gómez, J. J. (2022). Programación orientada a objetos (POO) en Python. Obtenido de https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/
+* Hector Docs. (27 de 09 de 2018). Atributos y métodos. Obtenido de https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
+* LIMA, A. (2022). CONSTRUCTORES EN PYTHON. Obtenido de https://es.acervolima.com/constructores-en-python/
+* R.L., C. (2019). Programación orientada a objetos¶. Obtenido de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion9/poo.html
+* Regularovich, V. (2022). constructor de clases de python. Obtenido de https://www.linuxteaching.com/article/python_class_constructor
+* Tutorial de Python. (2022). Clases. Obtenido de https://tutorial.recursospython.com/clases/
+* uniwebsidad. (2013). 5.2. Programación Orientada a Objetos. Obtenido de https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
+* yacklyon. (07 de 10 de 2019). CURSO de PYTHON 2020 CONSTRUCTORES. Obtenido de https://www.youtube.com/watch?v=ElObT5rOx2M
 

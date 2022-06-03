@@ -4,8 +4,8 @@
 ### Consulta
 
 Integrantes: 
-* ●	Miguel Alvarez
-* ●	Daniel Torres
+* 	Miguel Alvarez
+* 	Daniel Torres
 
 # Python
 

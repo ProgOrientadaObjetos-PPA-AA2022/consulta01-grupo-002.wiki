@@ -60,7 +60,7 @@ El nombre del constructor es siempre el mismo, el nombre de la función construc
  
 ![image](https://user-images.githubusercontent.com/103690658/171771891-2f19ea2d-f01c-410e-8f8b-7fdb21e4fb62.png)
 
-Tipos de constructores:
+### Tipos de constructores:
 ●	Constructor predeterminado: Es un constructor simple que no acepta ningún argumento y su definición tiene solo un argumento que es una referencia a la instancia que se está construyendo.
 
 ![image](https://user-images.githubusercontent.com/103690658/171771912-145a3dea-f0d7-4c62-9618-e0a9ae7f5c06.png)

@@ -73,7 +73,7 @@ Tipos de constructores:
 # Objetos en Python
 
 Python también permite la programación orientada a objetos, que es un paradigma de programación en la que los datos y las operaciones que pueden realizarse con esos datos se agrupan en unidades lógicas llamadas objetos. 
-¿Qué es un objeto?
+### ¿Qué es un objeto?
 Los objetos en Python son la clave para poder entender la Programación Orientada a Objetos. 
 Los objetos se definen usando clases (class()) y las variables que se definen en ella son propiedades comunes de ese objeto. Los objetos suelen representar conceptos del dominio del programa, como un estudiante, un vehículo, un computador, un celular, etc. Gracias a la programación orientada a objetos esta nos permite simplificar la lógica y estructura de programas extensos en los que intervienen muchos objetos que interactúan entre sí.
 Los datos que describen las características del objeto se llaman atributos y son la parte estática del objeto, mientras que las operaciones que puede realizar el objeto se llaman métodos y son la parte dinámica del objeto.

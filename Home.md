@@ -27,13 +27,13 @@ La estructura de una clase en Python puede ser de la siguiente manera:
 
 También hay que tener en cuenta los siguientes conceptos para poder entender que es una clase en Python:
 
-¿Qué es un atributo?
+### ¿Qué es un atributo?
 Los atributos o propiedades de los objetos son las características que puede tener un objeto. Como ejemplo podemos decir si el objeto es persona, los atributos que tendría deberían ser:, nombre, apellido, cedula, sexo, altura, etc.
 Podemos decir que los atributos son el dato que describen el estado de un objeto y pueden ser de cualquier tipo de dato.
  
 ![image](https://user-images.githubusercontent.com/103690658/171771771-64a5d81f-1405-4dc1-83c7-eabd881909d6.png)
 
-¿Qué es un método?
+### ¿Qué es un método?
 Un método es una función en sí, pero está dentro de una clase, podríamos llamar una función, pero cuando esta función está dentro de una clase quiere decir que es un método.
 Un método lo que hace en realidad es determinar una acción o un comportamiento y también pueden tener métodos otros tipos de objetos.
 

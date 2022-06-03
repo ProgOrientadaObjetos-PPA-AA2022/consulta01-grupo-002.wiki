@@ -1,20 +1,20 @@
-Universidad Técnica Particular de Loja
-Programación Orientada a Objetos
+# Universidad Técnica Particular de Loja
+# Programación Orientada a Objetos
 
-Consulta 01
+# Consulta 01
 
 Integrantes: 
-●	Miguel Alvarez
-●	Daniel Torres
+* ●	Miguel Alvarez
+* ●	Daniel Torres
 
-Python
+# Python
 
 ![image](https://user-images.githubusercontent.com/103690658/171771665-25b5dfca-14a4-40ad-864e-0c257a8ffb40.png)
 
 Podemos decir que Python es un lenguaje de programación que es de alto nivel, el cual está basado en orientación a objetos y con una semántica dinámica integrada, que se usa principalmente para el desarrollo web.
 Python es un lenguaje orientado a objetos, lo que quiere decir que tiene soporte de primer nivel para crear clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa. Python tiene un mecanismo que agrega clases con un mínimo de nuevas sintaxis y semánticas y es ideal para trabajar con grandes volúmenes de datos ya que, al ser multiplataforma, favorece su extracción y procesamiento.
 
-Clases en Python
+# Clases en Python
 
 Podemos definir que una clase sirve para crear nuestro propio tipo de dato que es definido por el usuario. Al momento de crear una nueva clase, estamos creando un nuevo tipo de objeto, lo que nos permite crear nuevas instancias de este tipo. Las instancias de una clase hacen relación a la creación de objetos de ese tipo y pueden tener métodos para modificar su estado.
 Se consideran las clases y objetos, los principales bloques de desarrollo para Python por ser un lenguaje orientado a objetos.
@@ -53,7 +53,7 @@ Existen diferentes tipos de métodos en Python:
 
 ![image](https://user-images.githubusercontent.com/103690658/171771849-91b38b3b-b8de-488b-9b12-22dca7cc0b8f.png)
 
-Constructores en Python
+# Constructores en Python
 
 En Python llamamos un constructor a un método especial que nos ayuda a instanciar un objeto usando las definiciones encontradas en tu clase. Python usa este constructor para crear tareas como la inicialización (asignar valores a variables), que se necesiten para iniciar y también pueden verificar que exista suficientes recursos para que el objeto desempeñe cualquier otra tarea para iniciar.
 El nombre del constructor es siempre el mismo, el nombre de la función constructora es __init__(). La función constructora se utiliza para inicializar todos los atributos de la clase. El constructor puede aceptar argumentos cuando es necesario crear objetos. También Python automáticamente crea un constructor vacío que no hace nada cuando creamos una clase sin la necesidad del constructor. Cada clase debe tener un constructor, aun cuando simplemente dependa del constructor.
@@ -70,7 +70,8 @@ Tipos de constructores:
 ![image](https://user-images.githubusercontent.com/103690658/171771945-58cc5d47-662c-4396-bd22-db01a69203e3.png)
 
 
-Objetos en Python
+# Objetos en Python
+
 Python también permite la programación orientada a objetos, que es un paradigma de programación en la que los datos y las operaciones que pueden realizarse con esos datos se agrupan en unidades lógicas llamadas objetos. 
 ¿Qué es un objeto?
 Los objetos en Python son la clave para poder entender la Programación Orientada a Objetos. 

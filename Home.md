@@ -1,7 +1,7 @@
-# Universidad Técnica Particular de Loja
-# Programación Orientada a Objetos
+### Universidad Técnica Particular de Loja
+### Programación Orientada a Objetos
 
-# Consulta 01
+### Consulta
 
 Integrantes: 
 * ●	Miguel Alvarez
